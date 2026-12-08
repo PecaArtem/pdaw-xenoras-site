@@ -1,0 +1,68 @@
+body {
+  background: #0a0f2c;
+  color: #e8ecff;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.navbar { background: rgba(10, 15, 44, .85); }
+.navbar-brand { color: #fff; font-weight: bold; }
+.menu-link { color: #cdd6ff; text-decoration: none; margin-left: 1rem; }
+.menu-link:hover { color: #5ee7ff; }
+
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(10, 15, 44, .6), rgba(10, 15, 44, .85)),
+    url("../img/server.png") center / cover,
+    linear-gradient(135deg, #1b3d9c, #6a3fe0);
+}
+
+.hero h1 { font-size: clamp(3rem, 10vw, 6rem); font-weight: 800; }
+.slogan { font-size: 1.4rem; margin-bottom: 2rem; }
+
+
+.btn-main {
+  background: linear-gradient(135deg, #5ee7ff, #8b5cf6);
+  border: 0;
+  color: #0a0f2c;
+  font-weight: bold;
+  margin: .3rem;
+  transition: transform .3s;
+}
+.btn-main:hover { color: #0a0f2c; transform: translateY(-3px); }
+.btn-outline-light { margin: .3rem; }
+
+
+.dark { background: #0f1640; }
+.text { max-width: 600px; color: #b7c2ee; }
+.ip { color: #5ee7ff; font-weight: bold; font-size: 1.3rem; }
+
+
+.box {
+  background: #161f55;
+  border: 1px solid #2a3680;
+  border-radius: 16px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform .3s;
+}
+.box:hover { transform: translateY(-6px); border-color: #8b5cf6; }
+
+
+.photo {
+  height: 240px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  transition: transform .3s;
+}
+.photo:hover { transform: scale(1.04); }
+.photo1 { background-image: url("../img/hub.png"), linear-gradient(135deg, #2a1b6e, #8b5cf6); }
+.photo2 { background-image: url("../img/xenorasPicture.png"), linear-gradient(135deg, #0f3a6e, #5ee7ff); }
+.photo3 { background-image: url("../img/spawn.png"), linear-gradient(135deg, #1b2a8c, #b55cf6); }
+
+
+footer { background: #050818; color: #8f9bd0; }
